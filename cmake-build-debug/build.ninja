@@ -50,8 +50,10 @@ cmake_ninja_workdir = D$:/Learning/aoc-2026/cmake-build-debug/
 build cmake_object_order_depends_target_aoc_2026: phony || .
 
 build CMakeFiles/aoc_2026.dir/main.cpp.obj: CXX_COMPILER__aoc_2026_unscanned_Debug D$:/Learning/aoc-2026/main.cpp || cmake_object_order_depends_target_aoc_2026
+  DEFINES = -DSRC_DIR=\"D:/Learning/aoc-2026\"
   DEP_FILE = CMakeFiles\aoc_2026.dir\main.cpp.obj.d
   FLAGS = -g -std=gnu++20 -fdiagnostics-color=always
+  INCLUDES = -ID:/Learning/aoc-2026
   OBJECT_DIR = CMakeFiles\aoc_2026.dir
   OBJECT_FILE_DIR = CMakeFiles\aoc_2026.dir
 
@@ -72,39 +74,6 @@ build aoc_2026.exe: CXX_EXECUTABLE_LINKER__aoc_2026_Debug CMakeFiles/aoc_2026.di
   TARGET_FILE = aoc_2026.exe
   TARGET_IMPLIB = libaoc_2026.dll.a
   TARGET_PDB = aoc_2026.exe.dbg
-
-# =============================================================================
-# Object build statements for EXECUTABLE target Day00
-
-
-#############################################
-# Order-only phony target for Day00
-
-build cmake_object_order_depends_target_Day00: phony || .
-
-build CMakeFiles/Day00.dir/day00/Day00.cpp.obj: CXX_COMPILER__Day00_unscanned_Debug D$:/Learning/aoc-2026/day00/Day00.cpp || cmake_object_order_depends_target_Day00
-  DEP_FILE = CMakeFiles\Day00.dir\day00\Day00.cpp.obj.d
-  FLAGS = -g -std=gnu++20 -fdiagnostics-color=always
-  OBJECT_DIR = CMakeFiles\Day00.dir
-  OBJECT_FILE_DIR = CMakeFiles\Day00.dir\day00
-
-
-# =============================================================================
-# Link build statements for EXECUTABLE target Day00
-
-
-#############################################
-# Link the executable Day00.exe
-
-build Day00.exe: CXX_EXECUTABLE_LINKER__Day00_Debug CMakeFiles/Day00.dir/day00/Day00.cpp.obj
-  FLAGS = -g
-  LINK_LIBRARIES = -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
-  OBJECT_DIR = CMakeFiles\Day00.dir
-  POST_BUILD = cd .
-  PRE_LINK = cd .
-  TARGET_FILE = Day00.exe
-  TARGET_IMPLIB = libDay00.dll.a
-  TARGET_PDB = Day00.exe.dbg
 
 
 #############################################
@@ -132,8 +101,6 @@ build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 # =============================================================================
 # Target aliases.
 
-build Day00: phony Day00.exe
-
 build aoc_2026: phony aoc_2026.exe
 
 # =============================================================================
@@ -144,7 +111,7 @@ build aoc_2026: phony aoc_2026.exe
 #############################################
 # Folder: D:/Learning/aoc-2026/cmake-build-debug
 
-build all: phony aoc_2026.exe Day00.exe
+build all: phony aoc_2026.exe
 
 # =============================================================================
 # Built-in targets
